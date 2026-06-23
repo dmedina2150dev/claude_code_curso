@@ -49,3 +49,6 @@ Este es el curso de Claude Code de [@Fernando Herrera](https://gist.github.com/K
   - [Claude install plugins](https://code.claude.com/docs/es/discover-plugins#code-intelligence)
 
 ### 6. **Configuraciones personales para optimizar el flujo de trabajo**
+ 
+  - [Skills.sh](https://www.skills.sh/) es una plataforma que permite a los desarrolladores crear y compartir habilidades personalizadas para Claude. Estas habilidades pueden ser utilizadas para automatizar tareas, mejorar la productividad y personalizar la experiencia de usuario.
+  - [Skills.sh Documentation](https://docs.skills.sh/) proporciona información detallada sobre cómo crear, configurar y utilizar habilidades en Skills.sh.
