@@ -2,10 +2,49 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Hola</title>
+  <title>Contador</title>
+  <style>
+    body {
+      background-color: #1e1e1e;
+      color: #f5f5f5;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    button {
+      background-color: #333;
+      color: #f5f5f5;
+      border: 1px solid #555;
+      padding: 8px 16px;
+      margin: 4px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    button:hover {
+      background-color: #444;
+    }
+  </style>
 </head>
 <body>
-  <p>Hola Mundo</p>
-  <p>Chao mundo</p>
+  <h1 id="numero">0</h1>
+  <button onclick="cambiar(-1)">-</button>
+  <button onclick="cambiar(1)">+</button>
+
+  <script>
+    let contador = 0;
+    const numero = document.getElementById("numero");
+
+    function cambiar(valor) {
+      contador += valor;
+      numero.textContent = contador;
+    }
+  </script>
 </body>
 </html>
