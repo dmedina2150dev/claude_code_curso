@@ -1,0 +1,3 @@
+[submodule "02-asteroides"]
+	path = 02-asteroides
+	url = git@github.com:dmedina2150dev/02-asteroides.git
